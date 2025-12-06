@@ -1,0 +1,119 @@
+/* SECTION */
+.projects-section {
+  padding: 5rem 1rem;
+  background: radial-gradient(circle at top, #172554, #0f172a 60%);
+  color: white;
+}
+
+.projects-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+/* TITLE */
+.projects-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+/* PROJECT CARD */
+.project-card {
+  background: rgba(30, 41, 59, 0.5); /* slate-800/50 */
+  backdrop-filter: blur(6px);
+  border-radius: 1rem;
+  padding: 2rem;
+  border: 1px solid #334155; /* slate-700 */
+  transition: all 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+
+.project-card:hover {
+  border-color: rgba(34, 211, 238, 0.5); /* cyan-500/50 */
+}
+
+/* HEADER */
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.project-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #22d3ee; /* cyan-400 */
+}
+
+.project-duration {
+  background: rgba(34, 211, 238, 0.2); /* cyan-500/20 */
+  color: #22d3ee; /* cyan-300 */
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+}
+
+/* DESCRIPTION */
+.project-description {
+  color: #cbd5e1; /* slate-300 */
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* SUBTITLE */
+.project-subtitle {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #e2e8f0; /* slate-200 */
+}
+
+/* FEATURES */
+.project-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  color: #cbd5e1; /* slate-300 */
+}
+
+.feature-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: #22d3ee; /* cyan-400 */
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+
+/* TECHNOLOGIES */
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tech-tag {
+  background-color: #1e293b; /* slate-700 */
+  color: #cbd5e1; /* slate-300 */
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  border: 1px solid #475569; /* slate-600 */
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .projects-title {
+    font-size: 2rem;
+  }
+
+  .project-card {
+    padding: 1rem;
+  }
+}

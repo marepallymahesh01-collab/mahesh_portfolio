@@ -1,0 +1,19 @@
+.footer {
+  padding: 2rem 1rem;
+  border-top: 1px solid #1e293b; /* slate-800 */
+  background: radial-gradient(circle at top, #172554, #0f172a 60%);
+}
+.footer-container {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  color: #94a3b8; /* slate-400 */
+}
+
+.footer-text {
+  margin-bottom: 1rem;
+}
+
+.footer-subtext {
+  font-size: 0.875rem; /* small text */
+}

@@ -1,0 +1,133 @@
+/* SECTION */
+.contact-section {
+  padding: 5rem 1rem;
+ background: radial-gradient(circle at top, #172554, #0f172a 60%);  color: white;
+}
+
+.contact-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* GRID */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* CARD */
+.contact-card {
+  background: rgba(30, 41, 59, 0.5); /* slate-800/50 */
+  backdrop-filter: blur(6px);
+  border-radius: 1rem;
+  padding: 2rem;
+  border: 1px solid #334155; /* slate-700 */
+}
+
+/* SUBTITLE */
+.contact-subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* CONTACT INFO */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  color: #cbd5e1; /* slate-300 */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.contact-item:hover {
+  color: #22d3ee; /* cyan-400 */
+}
+
+.contact-icon {
+  margin-right: 1rem;
+  color: #22d3ee; /* cyan-400 */
+}
+
+/* SOCIAL LINKS */
+.contact-social {
+  margin-top: 2rem;
+}
+
+.contact-social-title {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.contact-social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-link {
+  background-color: #1e293b; /* slate-700 */
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  transition: 0.3s;
+}
+
+.social-link:hover {
+  background-color: rgba(34, 211, 238, 0.2); /* cyan-500/20 */
+  color: #22d3ee; /* cyan-400 */
+}
+
+/* FORM */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: #1e293b; /* slate-700 */
+  border: 1px solid #475569; /* slate-600 */
+  border-radius: 0.5rem;
+  color: #cbd5e1; /* slate-300 */
+  font-size: 1rem;
+}
+
+.contact-input:focus {
+  outline: none;
+  border-color: #22d3ee; /* cyan-500 */
+}
+
+/* BUTTON */
+.contact-button {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  background: linear-gradient(to right, #06b6d4, #3b82f6); /* cyan-500 to blue-500 */
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.5);
+}

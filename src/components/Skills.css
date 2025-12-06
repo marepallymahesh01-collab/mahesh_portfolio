@@ -1,0 +1,139 @@
+/* SECTION */
+.skills-section {
+  padding: 5rem 1rem;
+  background: radial-gradient(circle at top, #172554, #0f172a 60%);
+  color: white;
+}
+
+/* CONTAINER */
+.skills-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+/* TITLE */
+.skills-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+/* GRID */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+/* CARD */
+.skills-card {
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(6px);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #334155; /* slate-700 */
+}
+
+/* HEADER */
+.skills-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.skills-header h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* ICON COLORS */
+.backend-icon {
+  color: #22d3ee; /* cyan-400 */
+  margin-right: 0.75rem;
+}
+
+.frontend-icon {
+  color: #3b82f6; /* blue-400 */
+  margin-right: 0.75rem;
+}
+
+.tools-icon {
+  color: #a855f7; /* purple-400 */
+  margin-right: 0.75rem;
+}
+
+/* SKILLS LIST */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tag {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px; /* full pill */
+  font-size: 0.875rem;
+  border: 1px solid;
+}
+
+.backend-tag {
+  background: rgba(34, 211, 238, 0.2); /* cyan-500/20 */
+  color: #22d3ee; /* cyan-300 */
+  border-color: rgba(34, 211, 238, 0.3);
+}
+
+.frontend-tag {
+  background: rgba(59, 130, 246, 0.2); /* blue-500/20 */
+  color: #60a5fa; /* blue-300 */
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.tools-tag {
+  background: rgba(168, 85, 247, 0.2); /* purple-500/20 */
+  color: #c084fc; /* purple-300 */
+  border-color: rgba(168, 85, 247, 0.3);
+}
+
+/* LANGUAGES CARD */
+.languages-card {
+  margin-top: 2rem;
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(6px);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #334155; /* slate-700 */
+}
+
+.languages-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.languages-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.languages-list span {
+  background: #1e293b; /* slate-700 */
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .skills-title {
+    font-size: 2rem;
+  }
+
+  .skills-card {
+    padding: 1rem;
+  }
+
+  .languages-card {
+    padding: 1rem;
+  }
+}

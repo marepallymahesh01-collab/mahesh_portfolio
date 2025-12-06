@@ -1,0 +1,147 @@
+/* SECTION */
+.about-section {
+  padding: 5rem 1rem;
+  background: #0f172a; /* slate-900 */
+  color: white;
+}
+
+/* CONTAINER */
+.about-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+/* TITLE */
+.about-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+/* CONTENT BOX */
+.about-content {
+  background: rgba(30, 41, 59, 0.5); /* slate-800/50 */
+  backdrop-filter: blur(6px);
+  border-radius: 1rem;
+  padding: 2rem;
+  border: 1px solid #334155; /* slate-700 */
+}
+
+.about-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #cbd5e1; /* slate-300 */
+  margin-bottom: 1.5rem;
+}
+
+/* SKILLS GRID */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* SKILL CARD */
+.skill-card {
+  background: rgba(30, 41, 59, 0.3); /* slate-700/30 */
+  border-radius: 0.75rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.skill-card h3 {
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+
+.skill-card p {
+  font-size: 14px;
+  color: #94a3b8; /* slate-400 */
+}
+
+/* ICON COLORS */
+.code-icon {
+  color: #22d3ee; /* cyan-400 */
+}
+
+.globe-icon {
+  color: #3b82f6; /* blue-400 */
+}
+
+.database-icon {
+  color: #a855f7; /* purple-400 */
+}
+
+/* EDUCATION SECTION */
+.education-section {
+  margin-top: 3rem;
+  background: rgba(30, 41, 59, 0.5); /* slate-800/50 */
+  backdrop-filter: blur(6px);
+  border-radius: 1rem;
+  padding: 2rem;
+  border: 1px solid #334155; /* slate-700 */
+}
+
+.education-section h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* EDUCATION LIST */
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.education-item {
+  border-left: 4px solid;
+  padding-left: 1rem;
+}
+
+.education-item h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.education-item .school {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.education-item .university {
+  color: #cbd5e1;
+  margin-bottom: 0.25rem;
+}
+
+.education-item .grade {
+  color: #e2e8f0; /* lighter slate */
+}
+
+/* BORDER COLORS */
+.cyan-border {
+  border-color: #22d3ee;
+}
+
+.blue-border {
+  border-color: #3b82f6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 2rem;
+  }
+
+  .skill-card {
+    padding: 0.75rem;
+  }
+
+  .education-section {
+    padding: 1.5rem;
+  }
+}
